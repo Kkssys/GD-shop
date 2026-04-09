@@ -1,0 +1,25 @@
+.products-page {
+  padding: 2rem 0;
+}
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.search-input {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 300px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+}
